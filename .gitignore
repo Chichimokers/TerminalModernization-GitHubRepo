@@ -1,0 +1,24 @@
+# Backups locales (no subir al repo)
+**/TerminalModernization-Backup/**
+*.bak
+*.orig
+
+# Archivos temporales
+*.log
+*.tmp
+*.nupkg
+*.zip
+*.msixbundle
+*.exe
+*.tar.xz
+
+# PowerShell
+__pycache__/
+*.ps1.cache
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+config.bat
+node_modules
