@@ -1,0 +1,112 @@
+{
+  "$help": "https://aka.ms/terminal-documentation",
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "defaultProfile": "{b8719c7e-6f0c-4b3e-9a11-1f1a2b3c4d51}",
+  "copyOnSelect": false,
+  "initialCols": 120,
+  "initialRows": 32,
+  "theme": "dark",
+  "useAcrylicInTabRow": true,
+  "actions": [
+    {
+      "command": { "action": "newTab", "profile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}" },
+      "id": "User.NewWindowsPowerShellTab",
+      "name": "Nueva pestana de Windows PowerShell"
+    },
+    {
+      "command": { "action": "newTab", "profile": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}" },
+      "id": "User.NewCommandPromptTab",
+      "name": "Nueva pestana de Command Prompt"
+    },
+    {
+      "command": { "action": "splitPane", "split": "vertical", "profile": "{b8719c7e-6f0c-4b3e-9a11-1f1a2b3c4d51}" },
+      "id": "User.SplitPowerShell7Vertical",
+      "name": "Dividir con PowerShell 7"
+    },
+    {
+      "command": { "action": "splitPane", "split": "horizontal", "profile": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}" },
+      "id": "User.SplitCommandPromptHorizontal",
+      "name": "Dividir horizontalmente con Command Prompt"
+    }
+  ],
+  "keybindings": [
+    { "keys": "ctrl+alt+shift+p", "id": "User.NewWindowsPowerShellTab" },
+    { "keys": "ctrl+alt+shift+c", "id": "User.NewCommandPromptTab" },
+    { "keys": "ctrl+alt+shift+1", "id": "User.SplitPowerShell7Vertical" },
+    { "keys": "ctrl+alt+shift+2", "id": "User.SplitCommandPromptHorizontal" }
+  ],
+  "profiles": {
+    "defaults": {
+      "font": { "face": "MesloLGM Nerd Font", "size": 11, "weight": "normal" },
+      "padding": "8, 8, 8, 8",
+      "colorScheme": "Modern Dark",
+      "opacity": 92,
+      "useAcrylic": true,
+      "startingDirectory": "%USERPROFILE%",
+      "cursorShape": "bar",
+      "cursorHeight": 22,
+      "antialiasingMode": "grayscale",
+      "scrollbackLines": 10000,
+      "closeOnExit": "graceful"
+    },
+    "list": [
+      {
+        "guid": "{b8719c7e-6f0c-4b3e-9a11-1f1a2b3c4d51}",
+        "name": "PowerShell 7",
+        "commandline": "C:\\Program Files\\PowerShell\\7\\pwsh.exe -NoLogo",
+        "icon": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+        "tabTitle": "pwsh",
+        "suppressApplicationTitle": true
+      },
+      {
+        "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+        "name": "Windows PowerShell",
+        "commandline": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoLogo",
+        "icon": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "tabTitle": "powershell",
+        "suppressApplicationTitle": true
+      },
+      {
+        "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+        "name": "Command Prompt",
+        "commandline": "C:\\Windows\\System32\\cmd.exe /k",
+        "icon": "C:\\Windows\\System32\\cmd.exe",
+        "tabTitle": "cmd",
+        "suppressApplicationTitle": true
+      },
+      {
+        "guid": "{22222222-3333-4444-5555-666666666666}",
+        "name": "Opencode - Proyectos",
+        "commandline": "pwsh.exe -NoExit -Command \"Set-Location 'D:\\Proyectos'; opencode\"",
+        "startingDirectory": "D:\\Proyectos",
+        "icon": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+        "tabTitle": "Opencode"
+      }
+    ]
+  },
+  "schemes": [
+    {
+      "name": "Modern Dark",
+      "background": "#0F1117",
+      "foreground": "#D4D7DE",
+      "cursorColor": "#61AFEF",
+      "selectionBackground": "#2A313C",
+      "black": "#1B1F27",
+      "red": "#E06C75",
+      "green": "#98C379",
+      "yellow": "#E5C07B",
+      "blue": "#61AFEF",
+      "purple": "#C678DD",
+      "cyan": "#56B6C2",
+      "white": "#D4D7DE",
+      "brightBlack": "#5C6370",
+      "brightRed": "#F07C85",
+      "brightGreen": "#B4D89A",
+      "brightYellow": "#F0CD92",
+      "brightBlue": "#7FB6F5",
+      "brightPurple": "#D39AF0",
+      "brightCyan": "#79CBD5",
+      "brightWhite": "#F2F4F8"
+    }
+  ]
+}
